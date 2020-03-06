@@ -37,11 +37,20 @@ Let's test main.cu. Get the binary by "make" and "make pin".
 9|1466|2492|441|890|
 10|1682|2658|417|784|
 
+Let's check the profile result: 
 
+![image](https://user-images.githubusercontent.com/1047435/76068273-d2ed7a80-5fcb-11ea-826d-68cb500ce463.png)
+![image](https://user-images.githubusercontent.com/1047435/76068352-f9abb100-5fcb-11ea-8684-860668f2c463.png)
 
-
-
+As you see, pinned 1,2,3 items are 1/3 of non-pinned! Here we do not count the stream parallel improvement. 
  
+Another comparasion:
+![image](https://user-images.githubusercontent.com/1047435/76069828-717adb00-5fce-11ea-808a-bcc52b8de9ab.png)
+![image](https://user-images.githubusercontent.com/1047435/76069843-793a7f80-5fce-11ea-8452-de807d846365.png)
+
+As you see, binary with streams is much faster regarding to memcpy and calculation.
+
+
 
 
 
